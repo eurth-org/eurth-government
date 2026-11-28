@@ -224,9 +224,10 @@
 </nav>
 
 <style>
+  /* Under the suite's pinned name line (@eurth/style sets --eu-sticky-top; 0 without it). */
   .nav {
     position: sticky;
-    top: 0;
+    top: var(--eu-sticky-top, 0px);
     z-index: 2;
     background: var(--header);
     border-bottom: 1px solid var(--line);

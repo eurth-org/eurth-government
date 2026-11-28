@@ -244,7 +244,8 @@
     const update = () => {
       // On wide screens the results sit beside the settings, so only the settings sections count.
       const ids = [...groups.map((g) => g.id), ...(narrow.matches ? ['results'] : [])];
-      const line = 120;
+      // 120px below whatever the suite pins above the bar (its name line).
+      const line = 120 + (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--eu-sticky-top')) || 0);
       let found = ids[0]!;
       for (const id of ids) {
         const el = document.getElementById(id);
@@ -661,7 +662,7 @@
     /* The name stays in view beside whichever settings you're changing; the rest scrolls. */
     .summary {
       position: sticky;
-      top: calc(var(--nav-height) + var(--space-3));
+      top: calc(var(--eu-sticky-top, 0px) + var(--nav-height) + var(--space-3));
       z-index: 1;
       box-shadow: 0 0 0 var(--space-3) var(--surface);
     }

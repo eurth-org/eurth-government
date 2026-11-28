@@ -113,8 +113,9 @@
   }
 }
 
+/* Both stop under the suite's pinned name line as well: --eu-sticky-top is its height. */
 html {
-  scroll-padding-top: calc(var(--nav-height) + var(--space-4));
+  scroll-padding-top: calc(var(--eu-sticky-top, 0px) + var(--nav-height) + var(--space-4));
 }
 
 /* The suite's header and footer keep Governmint's own gutter, so their edges line up with the
