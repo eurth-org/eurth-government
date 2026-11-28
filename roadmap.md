@@ -17,6 +17,14 @@ Three parts: what comes next, what each release added (newest first, times in UT
 - **Launch:** replace the old Filteries links in Eurth's Worldbuilding Tools docs, announce on the forum and Discord, and add Governmint to status.eurth.org.
 - **Automatic deploys:** they need the organisation's `CLOUDFLARE_API_TOKEN` secret (the handbook, Stack and hosting); until it is set, releases are deployed by hand.
 
+## 28 November 2026: under the pinned name line
+
+Feedback 164.
+
+- From `@eurth/style` 1.12.0 the line with the coin, "Governmint by Eurth" and the row of actions stays at the top of the screen on every Eurth tool. Governmint's section bar, with its own progress line, now stops under that line instead of at the very top, and so do the name card beside the settings and every jump to a section or a field. The bar itself is unchanged.
+- How: the three places that said where to stop (`SectionNav.svelte`, the name card in `App.svelte`, `scroll-padding-top` in `app.css`) add `var(--eu-sticky-top, 0px)`, the height the suite's line covers. With an older `@eurth/style` that is 0, and everything is where it was.
+- On a phone the pinned part is now the name, the actions, the search box, the sections and the country's name: 235 pixels, where it was 130.
+
 ## 16 November 2026: round 12, onto the shared shell with Governmint's own design kept (#12, 0.12.0)
 
 Feedback 146–160.
