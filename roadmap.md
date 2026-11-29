@@ -17,6 +17,10 @@ Three parts: what comes next, what each release added (newest first, times in UT
 - **Launch:** replace the old Filteries links in Eurth's Worldbuilding Tools docs, announce on the forum and Discord, and add Governmint to status.eurth.org.
 - **Automatic deploys:** they need the organisation's `CLOUDFLARE_API_TOKEN` secret (the handbook, Stack and hosting); until it is set, releases are deployed by hand.
 
+## 29 November 2026: the nightly update may open an issue
+
+- Since `@eurth/style` 1.13.0 the nightly update only deploys new `@eurth` packages to Governmint if the accessibility checks and the smoke test pass with them. If they don't, the site keeps the packages it had and the run ends red. `nightly.yml` now grants `issues: write`, so that run can also open an issue here saying what failed and what would have changed. Nothing on the site changes.
+
 ## 28 November 2026: under the pinned name line
 
 Feedback 164.
