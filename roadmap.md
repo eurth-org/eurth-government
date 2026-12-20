@@ -17,6 +17,10 @@ Three parts: what comes next, what each release added (newest first, times in UT
 - **Launch:** replace the old Filteries links in Eurth's Worldbuilding Tools docs, announce on the forum and Discord, and add Governmint to status.eurth.org.
 - **Automatic deploys:** they need the organisation's `CLOUDFLARE_API_TOKEN` secret (the handbook, Stack and hosting); until it is set, releases are deployed by hand.
 
+## 20 December 2026: tooltips stay on the screen on a phone
+
+- **Governmint's tooltips fit a phone's screen.** Governmint draws its own tooltips, pinned to the button's right edge and up to 320px wide on one line, so on a phone some ran off the side of the screen. They now take the fit the shell works out as each one shows (`@eurth/style` 1.18.0): the side with room, no wider than that room, wrapping where one line would not fit. On a wide screen one tooltip changes: Save's text was wider than its dark ground and stuck out of it, and now sits on two lines inside it. Colours, type and spacing are as they were (`src/app.css`). The nightly update had held 1.18.0 back over this; it comes with this change.
+
 ## 29 November 2026: the nightly update may open an issue
 
 - Since `@eurth/style` 1.13.0 the nightly update only deploys new `@eurth` packages to Governmint if the accessibility checks and the smoke test pass with them. If they don't, the site keeps the packages it had and the run ends red. `nightly.yml` now grants `issues: write`, so that run can also open an issue here saying what failed and what would have changed. Nothing on the site changes.
